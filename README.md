@@ -11,6 +11,5 @@
 - ✨ Thanks for visiting! Have a nice day :)
     
 <div style="display: flex; gap: 10px; justify-content: center;">
-  <img src=profile/stats.svg style="width: 54%;">
   <img src=profile/top-langs.svg style="width: 41%;">
 </div>
